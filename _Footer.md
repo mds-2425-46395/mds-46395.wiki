@@ -42,3 +42,6 @@ For other operating systems, go to the [nossoProjeto download](https://www.nosso
 
 # Make sure nossoProjeto is up and running:
 
+
+// instruções ...
+
